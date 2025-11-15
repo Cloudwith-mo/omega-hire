@@ -1,0 +1,98 @@
+search:
+  keywords:
+    - "Senior Systems Engineer"
+    - "Cloud Engineer"
+    - "DevOps Engineer"
+    - "Site Reliability Engineer"
+  locations:
+    - "Remote"
+    - "Austin, TX"
+    - "New York, NY"
+  salary_floor: 150000
+  max_jobs: 25
+sources:
+  indeed: true
+  linkedin: false
+  ziprecruiter: false
+keywords:
+  must_have:
+    - AWS
+    - Terraform
+    - Kubernetes
+    - Linux
+    - Automation
+  nice_to_have:
+    - Python
+    - MLOps
+    - Security
+filters:
+  exclude_titles:
+    - Intern
+    - Junior
+  exclude_keywords:
+    - "iOS"
+    - "Android"
+
+linkedin:
+  search_url: "https://www.linkedin.com/jobs/search/?keywords=cloud%20engineer&location=United%20States&f_AL=true"
+
+ziprecruiter:
+  search_url: "https://www.ziprecruiter.com/candidate/search?search=Cloud%20Engineer&location=Remote"
+
+scoring:
+  use_llm: false
+  min_score: 0.7
+  must_have_keywords:
+    - aws
+    - cloud
+    - devops
+    - sre
+  nice_to_have_keywords:
+    - terraform
+    - kubernetes
+    - automation
+    - security
+  avoid_keywords:
+    - "c++"
+    - embedded
+    - firmware
+  seniority_keywords:
+    junior:
+      - "junior"
+      - "entry"
+      - "new grad"
+    mid:
+      - "mid-level"
+      - "ii"
+      - "2-4 years"
+    senior:
+      - "senior"
+      - "iii"
+      - "5+ years"
+  remote_indicators:
+    - "remote"
+    - "work from home"
+    - "fully remote"
+    - "100% remote"
+  onsite_indicators:
+    - "on-site"
+    - "on site"
+
+resume_selection:
+  default_profile: "cloud"
+  ai_trigger_keywords:
+    - "ml"
+    - "machine learning"
+    - "ai"
+    - "data scientist"
+    - "llm"
+    - "mlops"
+
+qa:
+  use_llm: false
+  sensitive_keywords:
+    - salary
+    - compensation
+    - rate
+    - hourly
+    - pay

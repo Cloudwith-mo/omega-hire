@@ -1,0 +1,57 @@
+name: Muhammad Adeyemi
+email: you@example.com
+phone: "+1-555-010-1234"
+location:
+  city: Austin
+  state: TX
+linkedin: https://www.linkedin.com/in/your-profile/
+summary: >
+  Senior Systems & Cloud Engineer with strong AWS, automation, and security experience,
+  currently transitioning into AI/MLOps and LLM-powered tools.
+resumes:
+  cloud:
+    path: /Users/muhammadadeyemi/Documents/resume_cloud.pdf
+    persona: >
+      Senior Systems & Cloud Engineer focused on AWS, automation, infrastructure, and security.
+    keywords:
+      - cloud
+      - aws
+      - devops
+      - sre
+      - systems
+      - infrastructure
+  ai:
+    path: /Users/muhammadadeyemi/Documents/resume_ai.pdf
+    persona: >
+      Systems & AI Engineer combining cloud reliability with ML, MLOps, and LLM productization.
+    keywords:
+      - ai
+      - machine learning
+      - ml
+      - llm
+      - data
+      - mlops
+qa:
+  python_experience: >
+    I have 8+ years of hands-on Python experience building automation tooling, backend APIs,
+    and data workflows using libraries like FastAPI, Pandas, and the AWS SDK.
+  aws_experience: >
+    I have 9+ years designing and operating production workloads on AWS across EC2, Lambda,
+    RDS, VPC/IAM networking, and infrastructure-as-code tooling such as CloudFormation and Terraform.
+  devops_experience: >
+    I lead DevOps initiatives including CI/CD pipeline design, containerization with Docker/Kubernetes,
+    infrastructure observability, and security hardening for regulated systems.
+  general_background: >
+    I’m a Senior Systems & Cloud Engineer focused on AWS, automation, and reliability with
+    growing experience in AI/ML and LLM-powered tooling.
+application_answers:
+  work_authorization: "Yes, I am authorized to work in the US without sponsorship."
+  sponsorship_needed: "No"
+  relocate: "Yes, I am open to relocation."
+  remote_preference: "I am comfortable with remote, hybrid, or on-site depending on the role."
+default_skills:
+  - AWS
+  - Terraform
+  - Kubernetes
+  - Python
+  - Automation

@@ -1,0 +1,20 @@
+# Python / venv
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Local data / automation artifacts
+userdata/
+tracker/
+applications.db
+*.log
+
+# Secrets
+.env
+*.env
+
+# OS/editor
+.DS_Store
+.idea/
+.vscode/
